@@ -1,0 +1,17 @@
+{
+  "name": "My Dune app",
+  "description": "A Dune application",
+  "externalId": "my-dune-app",
+  "versionTag": "0.0.1",
+  "deployments": [
+    {
+      "org": "cog-cdf-nikhil",
+      "project": "nikhil-project",
+      "baseUrl": "https://bluefield.cognitedata.com",
+      "published": true,
+      "deployClientId": "",
+      "deploySecretName": "cog-demo_lervik-industries_api"
+    }
+  ]
+}
+
